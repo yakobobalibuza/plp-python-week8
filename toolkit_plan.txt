@@ -1,0 +1,54 @@
+PLP PYTHON WEEK 8 - TOOLKIT PLAN
+=================================
+
+TOOLKIT NAME
+Student Toolkit
+
+TOOLS
+1. Simple Calculator
+   This tool asks the user for two numbers and performs addition, subtraction,
+   multiplication, or division.
+
+2. To-Do List
+   This tool lets the user add tasks, view saved tasks, and remove tasks while
+   the program is running.
+
+3. Number Guessing Game
+   This tool asks the user to guess a secret number between 1 and 10 and gives
+   hints until the correct number is guessed.
+
+EXACT MENU TEXT
+Welcome to the Student Toolkit!
+Choose a tool:
+1. Simple Calculator
+2. To-Do List
+3. Number Guessing Game
+4. Quit
+Enter your choice (1-4):
+
+CONCEPTS USED
+1. Simple Calculator:
+   - input() and print()
+   - float() for number input
+   - if / elif / else to select an operation
+   - f-strings for friendly messages
+   - try / except to handle invalid number input and division by zero
+
+2. To-Do List:
+   - A list to store tasks
+   - append() to add a task
+   - pop() to remove a task
+   - for loop to display tasks
+   - if / elif / else to handle menu choices
+   - f-strings for clear messages
+
+3. Number Guessing Game:
+   - random.randint() to choose a secret number
+   - while loop to keep asking until the guess is correct
+   - if / elif / else to give hints
+   - try / except to handle invalid input
+
+MAIN PROGRAM:
+- A while loop keeps showing the main menu until the user chooses Quit.
+- if / elif / else routes the user's choice to the correct tool.
+- Invalid menu choices receive a polite message instead of crashing.
